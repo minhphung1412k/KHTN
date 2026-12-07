@@ -1240,8 +1240,8 @@
       simBottle.setAttribute("transform", "translate(0 " + bottleY.toFixed(1) + ")");
       simPulley.setAttribute("transform", "rotate(" + (360 * bottleDrop).toFixed(1) + " 660 250)");
       const latchShift = 28 * release;
-      simLatch.setAttribute("transform", "translate(" + (-latchShift).toFixed(1) + " 0)");
-      const ropeEnd = 300 - latchShift;
+      simLatch.setAttribute("transform", "translate(" + latchShift.toFixed(1) + " 0)");
+      const ropeEnd = 300 + latchShift;
       simCord.setAttribute("d",
         "M660 " + (350 + bottleY).toFixed(1) +
         " L660 275 Q660 225 620 225 L" + ropeEnd.toFixed(1) + " 225 L" + ropeEnd.toFixed(1) + " 253");
