@@ -926,6 +926,15 @@
     funnel.rotation.x = Math.PI;
     modelRoot.add(funnel);
 
+    // One small fixed guide pulley changes the pull-cord direction toward the latch.
+    const guidePulley = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.026, 10, 32), darkSteelMat);
+    guidePulley.position.set(0.92, 1.78, 0.25);
+    modelRoot.add(guidePulley);
+    const guidePulleyAxle = makeCylinder(0.025, 0.025, 0.14, steelMat, 12);
+    guidePulleyAxle.rotation.x = Math.PI / 2;
+    guidePulleyAxle.position.set(0.92, 1.78, 0.25);
+    modelRoot.add(guidePulleyAxle);
+
     // A simple sliding pin holds the lower curtain ring in the raised position.
     const latchGroup = new THREE.Group();
     latchGroup.position.set(0.60, openBottomY, 0.24);
