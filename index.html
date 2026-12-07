@@ -225,6 +225,7 @@
     .sim-action-row .action-btn { min-height:42px; }
     .sim-progress { height:8px; overflow:hidden; border-radius:99px; background:#e6eef1; }
     .sim-progress > span { display:block; width:0; height:100%; border-radius:99px; background:linear-gradient(90deg,#55b6c8,#247d9c); transition:width .08s linear; }
+    #detail-progress { display:block; height:100%; border-radius:99px; background:linear-gradient(90deg,#55b6c8,#247d9c); transition:width .08s linear; }
     .sim-phase-list { display:flex; flex-direction:column; gap:9px; }
     .sim-phase { display:grid; grid-template-columns:28px 1fr; align-items:start; gap:9px; opacity:.52; transition:opacity .2s ease; }
     .sim-phase.active, .sim-phase.done { opacity:1; }
@@ -1349,8 +1350,8 @@
       latchGroup.position.x = THREE.MathUtils.damp(latchGroup.position.x, latchReleased ? 0.34 : 0.60, 3.8, delta);
       const waterScale = Math.max(0.001, reservoirLevel);
       bottleWater.scale.y = waterScale;
-      bottleWater.position.y = -0.255 + 0.10 * waterScale;
-      bottleWaterSurface.position.y = -0.255 + 0.20 * waterScale;
+      bottleWater.position.y = -0.15 + 0.10 * waterScale;
+      bottleWaterSurface.position.y = -0.15 + 0.20 * waterScale;
       updateLeverCord();
       updateStatusText();
 
