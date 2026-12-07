@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#eef5f7" />
-  <meta name="description" content="Mô phỏng giàn phơi Vòm Mưa: mái vòm 1,6 m, vòng xoay 1 m và cơ cấu chai nước - đòn bẩy tự nhả chốt hạ rèm." />
+  <meta name="description" content="Mô phỏng giàn phơi Vòm Mưa: mái vòm 1,6 m, vòng xoay 1 m và cơ cấu chai nước - puly cố định - chốt trượt tự hạ rèm." />
   <title>Giàn phơi Vòm Mưa — Mô phỏng 3D</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -295,7 +295,7 @@
           <div>
             <div class="eyebrow">PROJECT CONCEPT · 01</div>
             <h1>Giàn phơi <span style="color:#287f9c">Vòm Mưa</span></h1>
-            <p class="intro-copy">Giàn phơi mái mica trong suốt đường kính 1,6 m, vòng treo xoay đường kính khoảng 1 m. Khi mưa, một chai hứng nước làm đòn bẩy nhả chốt; vòng đáy có trọng lượng kéo rèm áo mưa trượt xuống bao quanh quần áo.</p>
+            <p class="intro-copy">Giàn phơi có mái mica trong suốt đường kính 1,6 m và vòng treo xoay đường kính khoảng 1 m. Khi mưa, chai hứng nước nặng dần rồi đi xuống, kéo dây qua một puly cố định để rút chốt trượt; vòng đáy tự trọng kéo rèm áo mưa hạ xuống bao quanh quần áo.</p>
           </div>
           <div class="view-tag">3D INTERACTIVE MODEL</div>
         </div>
@@ -320,7 +320,7 @@
 
         <div class="project-note">
           <strong>Ý TƯỞNG CỐT LÕI</strong>
-          <p>Mái vòm mica trong suốt có đường kính mục tiêu 1,6 m; vòng phơi xoay độc lập khoảng 1 m. Mưa được dẫn từ mái vào một chai hứng nước. Khi chai đủ nặng, chai làm đầu dài của đòn bẩy hạ xuống; đầu ngắn nâng lên, kéo dây nhả chốt. Chốt mở ra, vòng đáy nhẹ có trọng lượng tự thân trượt xuống theo dây dẫn hướng và kéo rèm tận dụng từ áo mưa cũ bao quanh quần áo. Khi có gió, cánh đón gió làm vòng treo quay để tăng lưu thông không khí. Đây là mô hình ý tưởng; lực, độ ma sát, độ kín và độ an toàn cần được thử nghiệm thực tế.</p>
+          <p>Mái vòm mica trong suốt có đường kính mục tiêu 1,6 m; vòng phơi xoay độc lập khoảng 1 m. Máng mái dẫn nước vào một chai nhựa được treo bằng dây. Khi nước làm chai nặng dần, chai đi xuống và kéo đầu dây qua một puly cố định; đầu dây còn lại rút chốt trượt theo phương ngang. Chốt chỉ giữ vòng đáy ở vị trí chờ, còn các gờ đỡ chịu tải. Khi chốt rút ra, vòng đáy trượt xuống theo dây dẫn hướng nhờ trọng lực và kéo rèm tận dụng từ áo mưa cũ bao quanh quần áo. Khi có gió, cánh đón gió làm vòng treo quay để tăng lưu thông không khí. Đây là mô hình ý tưởng; lực, độ ma sát, độ kín và độ an toàn cần được thử nghiệm thực tế.</p>
         </div>
       </section>
 
@@ -345,7 +345,7 @@
             <p class="small-note">Gió tác động lên các cánh đón gió, làm vòng treo quay và tạo luồng khí đi qua quần áo.</p>
           </div>
           <div class="toggle-row">
-            <div class="toggle-copy"><strong>Tự động hạ rèm khi mưa</strong><small>Chai nước làm đòn bẩy nhả chốt; trọng lực kéo rèm xuống</small></div>
+            <div class="toggle-copy"><strong>Tự động hạ rèm khi mưa</strong><small>Chai nước kéo dây qua puly để rút chốt; trọng lực kéo rèm xuống</small></div>
             <label class="switch" aria-label="Tự động hạ rèm"><input id="auto-curtain" type="checkbox" checked /><span class="switch-track"></span></label>
           </div>
         </section>
@@ -368,6 +368,7 @@
             <button class="action-btn" id="rotate-right">↷ 45°</button>
             <button class="action-btn" id="auto-rotate">Tự xoay: Tắt</button>
           </div>
+          <button class="action-btn full" id="focus-mechanism">◎ Xem cận cảnh chai – puly – chốt</button>
           <button class="action-btn full" id="reset-view">⌖ Đặt lại góc nhìn 3D</button>
           <p class="small-note">Bạn có thể kéo trực tiếp trên mô hình để quan sát từ nhiều phía.</p>
         </section>
@@ -376,9 +377,9 @@
           <div class="panel-head"><div class="panel-title">Nguyên lý hoạt động</div><div class="panel-kicker">HOW IT WORKS</div></div>
           <div class="mechanism-list">
             <div class="mechanism-step"><div class="step-num">01</div><div><strong>Đón ánh sáng</strong><p>Mái vòm mica trong suốt che phía trên nhưng vẫn cho ánh sáng xuyên qua.</p></div></div>
-            <div class="mechanism-step"><div class="step-num">02</div><div><strong>Thu nước vào một chai</strong><p>Máng ở mép mái dẫn nước mưa vào một chai nhựa tái sử dụng.</p></div></div>
-            <div class="mechanism-step"><div class="step-num">03</div><div><strong>Đòn bẩy nhả chốt</strong><p>Chai nặng dần làm đầu dài của thanh đòn bẩy hạ xuống; đầu ngắn nâng lên và kéo dây rút chốt giữ.</p></div></div>
-            <div class="mechanism-step"><div class="step-num">04</div><div><strong>Trọng lực hạ rèm</strong><p>Chốt vừa nhả, vòng đáy có trọng lượng nhẹ trượt xuống theo dây dẫn hướng và kéo rèm áo mưa bao quanh quần áo.</p></div></div>
+            <div class="mechanism-step"><div class="step-num">02</div><div><strong>Chai nặng dần và đi xuống</strong><p>Nước tích lại làm chai nặng hơn; chai dịch xuống một đoạn và kéo đầu dây thứ nhất.</p></div></div>
+            <div class="mechanism-step"><div class="step-num">03</div><div><strong>Puly đổi hướng lực kéo</strong><p>Dây đi qua một puly cố định: chai đi xuống thì đầu dây còn lại kéo ngang, rút chốt trượt khỏi vòng đáy.</p></div></div>
+            <div class="mechanism-step"><div class="step-num">04</div><div><strong>Trọng lực hạ rèm</strong><p>Chốt vừa rút, vòng đáy trượt xuống theo các dây dẫn hướng và kéo rèm áo mưa bao quanh quần áo.</p></div></div>
             <div class="mechanism-step"><div class="step-num">05</div><div><strong>Gió làm vòng phơi quay</strong><p>Cánh đón gió làm vòng treo chuyển động; không khí lưu thông hỗ trợ nước bay hơi và làm khô quần áo.</p></div></div>
           </div>
         </section>
@@ -393,7 +394,7 @@
             <div>
               <div class="eyebrow">MECHANISM LAB · 02</div>
               <h1>Cơ cấu <span style="color:#287f9c">tự hạ rèm</span></h1>
-              <p class="intro-copy">Quan sát từng bước: nước mưa làm chai nặng dần, đòn bẩy chuyển động, dây rút chốt và vòng đáy kéo rèm trượt xuống nhờ trọng lực.</p>
+              <p class="intro-copy">Quan sát đúng cơ cấu mới: nước làm chai nặng và đi xuống, dây qua puly cố định rút chốt trượt; vòng đáy tự hạ rèm nhờ trọng lực.</p>
             </div>
             <div class="view-tag">STEP-BY-STEP SIMULATION</div>
           </div>
@@ -401,33 +402,23 @@
           <div class="detail-stage">
             <div class="detail-stage-head">
               <div class="detail-stage-title">MẶT CẮT NGUYÊN LÝ CƠ KHÍ</div>
-              <div class="detail-stage-tag">1 CHAI · 1 ĐÒN BẨY · 1 CHỐT</div>
+              <div class="detail-stage-tag">1 CHAI TREO · 1 PULY · 1 CHỐT TRƯỢT</div>
             </div>
-            <svg class="mechanism-svg" id="mechanism-diagram" viewBox="0 0 920 560" role="img" aria-label="Sơ đồ mô phỏng nước mưa làm chai nặng, đòn bẩy nhả chốt và rèm tự hạ">
+            <svg class="mechanism-svg" id="mechanism-diagram" viewBox="0 0 920 560" role="img" aria-label="Mô phỏng cơ cấu chai nước treo kéo dây qua một puly cố định để rút chốt trượt và hạ rèm">
               <defs>
-                <linearGradient id="diagramBg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#f8fcfd"/><stop offset="1" stop-color="#e6f0f3"/>
-                </linearGradient>
-                <linearGradient id="waterFill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#74c9e0"/><stop offset="1" stop-color="#2589b2"/>
-                </linearGradient>
-                <linearGradient id="curtainFill" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#63adbf" stop-opacity=".15"/><stop offset=".5" stop-color="#63adbf" stop-opacity=".36"/><stop offset="1" stop-color="#63adbf" stop-opacity=".15"/>
-                </linearGradient>
-                <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
-                  <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#315c6c" flood-opacity=".13"/>
-                </filter>
+                <linearGradient id="diagramBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcfd"/><stop offset="1" stop-color="#e6f0f3"/></linearGradient>
+                <linearGradient id="waterFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74c9e0"/><stop offset="1" stop-color="#2589b2"/></linearGradient>
+                <linearGradient id="curtainFill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#63adbf" stop-opacity=".15"/><stop offset=".5" stop-color="#63adbf" stop-opacity=".36"/><stop offset="1" stop-color="#63adbf" stop-opacity=".15"/></linearGradient>
+                <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#315c6c" flood-opacity=".13"/></filter>
               </defs>
               <rect x="0" y="0" width="920" height="560" fill="url(#diagramBg)"/>
               <path d="M155 205 Q455 28 755 205" fill="none" stroke="#8fc6d4" stroke-width="19" stroke-linecap="round" opacity=".18"/>
               <path d="M155 205 Q455 28 755 205" fill="none" stroke="#78afc0" stroke-width="7" stroke-linecap="round"/>
-              <path d="M155 205 Q455 28 755 205" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".85"/>
-              <path d="M150 207 L170 219 L194 211" fill="none" stroke="#387e96" stroke-width="5" stroke-linecap="round"/>
-              <path d="M725 205 Q750 210 770 228 L770 344" fill="none" stroke="#4e8799" stroke-width="7" stroke-linecap="round"/>
-              <path d="M756 345 L784 345" stroke="#4e8799" stroke-width="7" stroke-linecap="round"/>
-              <text x="778" y="191" font-size="13" fill="#517684" font-weight="700">Máng thu nước</text>
-              <path id="rain-stream" d="M770 235 L770 355 Q770 371 753 371 L586 371" fill="none" stroke="#4da9cb" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9" opacity=".8"/>
-              <path d="M260 222 L260 460 M660 222 L660 460" stroke="#8da8b2" stroke-width="5" stroke-linecap="round" opacity=".62"/>
+              <path d="M155 205 Q455 28 755 205" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+              <path d="M725 205 Q750 210 770 228 L770 310 Q770 330 748 330 L684 330" fill="none" stroke="#4e8799" stroke-width="7" stroke-linecap="round"/>
+              <text x="760" y="190" font-size="13" fill="#517684" font-weight="700">Máng thu nước</text>
+              <path id="rain-stream" d="M684 330 L684 344" fill="none" stroke="#4da9cb" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 8" opacity=".9"/>
+              <path d="M260 222 L260 470 M660 222 L660 470" stroke="#8da8b2" stroke-width="5" stroke-linecap="round" opacity=".62"/>
               <path d="M260 222 L660 222" stroke="#547d8d" stroke-width="8" stroke-linecap="round"/>
               <rect id="curtain-fabric" x="268" y="228" width="384" height="40" rx="5" fill="url(#curtainFill)" stroke="#64aabd" stroke-width="1.5"/>
               <path id="curtain-folds" d="M280 231 L280 266 M296 231 L296 266 M312 231 L312 266 M328 231 L328 266 M344 231 L344 266 M360 231 L360 266 M376 231 L376 266 M392 231 L392 266 M408 231 L408 266 M424 231 L424 266 M440 231 L440 266 M456 231 L456 266 M472 231 L472 266 M488 231 L488 266 M504 231 L504 266 M520 231 L520 266 M536 231 L536 266 M552 231 L552 266 M568 231 L568 266 M584 231 L584 266 M600 231 L600 266 M616 231 L616 266 M632 231 L632 266" stroke="#5b9bad" stroke-opacity=".48" stroke-width="1.2"/>
@@ -435,48 +426,47 @@
               <circle id="guide-left" cx="260" cy="268" r="9" fill="#e7f5f8" stroke="#357e96" stroke-width="3"/>
               <circle id="guide-right" cx="660" cy="268" r="9" fill="#e7f5f8" stroke="#357e96" stroke-width="3"/>
               <g opacity=".9">
-                <path d="M393 302 L393 318 L365 318 L365 335 L393 335" fill="none" stroke="#829ca6" stroke-width="3"/>
-                <path d="M430 302 L430 318 L458 318 L458 335 L430 335" fill="none" stroke="#829ca6" stroke-width="3"/>
-                <path d="M493 302 L493 318 L521 318 L521 335 L493 335" fill="none" stroke="#829ca6" stroke-width="3"/>
+                <path d="M393 302 L393 318 L365 318 L365 335 L393 335 M430 302 L430 318 L458 318 L458 335 L430 335 M493 302 L493 318 L521 318 L521 335 L493 335" fill="none" stroke="#829ca6" stroke-width="3"/>
                 <path d="M402 333 Q392 346 400 393 L430 393 L438 346 Q437 333 423 333 Z" fill="#e3b98d" stroke="#a98a6a" stroke-width="1.5"/>
                 <path d="M465 333 Q454 346 463 393 L493 393 L501 346 Q500 333 486 333 Z" fill="#86afbd" stroke="#648e9c" stroke-width="1.5"/>
                 <path d="M528 333 Q517 346 526 393 L556 393 L564 346 Q563 333 549 333 Z" fill="#9cbba9" stroke="#6c927d" stroke-width="1.5"/>
                 <path d="M415 300 Q415 286 429 286 Q443 286 443 300 M478 300 Q478 286 492 286 Q506 286 506 300 M541 300 Q541 286 555 286 Q569 286 569 300" fill="none" stroke="#6d8791" stroke-width="2.2"/>
                 <text x="476" y="416" text-anchor="middle" fill="#708893" font-size="12" font-weight="700">QUẦN ÁO</text>
               </g>
-              <g id="latch-assembly" transform="translate(0 0)">
-                <rect x="235" y="250" width="42" height="25" rx="5" fill="#d4e5ea" stroke="#57899a" stroke-width="2"/>
-                <rect id="latch-pin" x="250" y="258" width="46" height="9" rx="4" fill="#527b8c" filter="url(#softShadow)"/>
-                <circle cx="250" cy="262.5" r="5" fill="#eaf5f7" stroke="#527b8c" stroke-width="2"/>
+              <g id="fixed-ring-support">
+                <rect x="236" y="268" width="34" height="12" rx="3" fill="#9ab3bc" stroke="#587e8d" stroke-width="2"/>
+                <rect x="250" y="216" width="20" height="12" rx="3" fill="#d3e6eb" stroke="#628d9d" stroke-width="2"/>
               </g>
-              <path id="pull-cord" d="M348 448 Q320 398 310 350 Q300 300 250 262" fill="none" stroke="#526d78" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="310" cy="350" r="15" fill="#e9f1f4" stroke="#567d8b" stroke-width="5"/>
-              <circle cx="310" cy="350" r="4" fill="#567d8b"/>
-              <text x="282" y="379" font-size="11" fill="#657e89" font-weight="700">Puly dẫn hướng</text>
-              <g id="lever-beam" transform="rotate(0 460 448)">
-                <line x1="345" y1="448" x2="570" y2="448" stroke="#466b7b" stroke-width="14" stroke-linecap="round" filter="url(#softShadow)"/>
-                <line x1="345" y1="444" x2="570" y2="444" stroke="#9bb8c2" stroke-width="3" stroke-linecap="round"/>
-                <g id="water-bottle">
-                  <rect x="548" y="366" width="45" height="78" rx="10" fill="#e7f5f8" fill-opacity=".9" stroke="#568da0" stroke-width="3"/>
-                  <path d="M558 366 L558 357 L583 357 L583 366" fill="none" stroke="#568da0" stroke-width="4" stroke-linecap="round"/>
-                  <rect x="559" y="357" width="23" height="8" rx="3" fill="#80b9c7" stroke="#568da0" stroke-width="1.5"/>
-                  <rect id="detail-water-fill" x="553" y="438" width="35" height="0" rx="4" fill="url(#waterFill)"/>
-                  <path d="M553 383 L588 383" stroke="#9fc7d1" stroke-width="1.5" stroke-dasharray="3 4"/>
-                </g>
+              <g id="latch-assembly">
+                <rect x="246" y="247" width="62" height="12" rx="5" fill="#527b8c" stroke="#315968" stroke-width="2" filter="url(#softShadow)"/>
+                <circle cx="300" cy="253" r="5" fill="#d9e9ed" stroke="#315968" stroke-width="2"/>
               </g>
-              <path d="M460 458 L429 505 L491 505 Z" fill="#c2d6dc" stroke="#658a98" stroke-width="2.5"/>
-              <circle cx="460" cy="448" r="13" fill="#e8f3f6" stroke="#497b8d" stroke-width="4"/>
-              <path d="M360 505 L560 505" stroke="#809da7" stroke-width="5" stroke-linecap="round"/>
-              <text x="460" y="528" text-anchor="middle" font-size="12" fill="#5f7b87" font-weight="700">ĐIỂM TỰA</text>
-              <text x="448" y="484" text-anchor="middle" font-size="11" fill="#557481" font-weight="700">ĐÒN BẨY</text>
-              <text x="571" y="345" text-anchor="middle" font-size="12" fill="#47798b" font-weight="700">CHAI HỨNG NƯỚC</text>
-              <text x="245" y="239" text-anchor="middle" font-size="11" fill="#47798b" font-weight="700">CHỐT GIỮ</text>
-              <text x="670" y="300" font-size="11" fill="#6e8791">Dây dẫn hướng</text>
-              <path d="M690 304 L665 320" stroke="#8aa5ae" stroke-width="1.5"/>
+              <text x="270" y="300" text-anchor="middle" font-size="11" fill="#47798b" font-weight="700">CHỐT TRƯỢT</text>
+              <path d="M255 310 L255 283" stroke="#8aa5ae" stroke-width="1.5"/>
+              <g id="pulley-wheel" transform="rotate(0 660 250)">
+                <circle cx="660" cy="250" r="25" fill="#e6f0f3" stroke="#526d78" stroke-width="8"/>
+                <circle cx="660" cy="250" r="5" fill="#526d78"/>
+                <path d="M660 228 L660 272 M638 250 L682 250" stroke="#7997a2" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <path d="M684 235 L704 217 L724 217" fill="none" stroke="#7896a1" stroke-width="5" stroke-linecap="round"/>
+              <text x="710" y="207" font-size="12" fill="#47798b" font-weight="700">PULY CỐ ĐỊNH</text>
+              <path id="pull-cord" d="M660 350 L660 275 Q660 225 620 225 L300 225 L300 253" fill="none" stroke="#526d78" stroke-width="3.5" stroke-linecap="round"/>
+              <g id="water-bottle">
+                <rect x="638" y="350" width="44" height="88" rx="10" fill="#e7f5f8" fill-opacity=".9" stroke="#568da0" stroke-width="3"/>
+                <path d="M646 350 L646 340 L674 340 L674 350" fill="none" stroke="#568da0" stroke-width="4" stroke-linecap="round"/>
+                <rect x="648" y="338" width="24" height="9" rx="3" fill="#80b9c7" stroke="#568da0" stroke-width="1.5"/>
+                <rect id="detail-water-fill" x="643" y="436" width="34" height="0" rx="4" fill="url(#waterFill)"/>
+                <path d="M643 370 L677 370" stroke="#9fc7d1" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <path d="M660 335 L660 324" stroke="#526d78" stroke-width="3"/>
+                <circle cx="660" cy="322" r="4" fill="#526d78"/>
+              </g>
+              <text x="708" y="382" font-size="12" fill="#47798b" font-weight="700">CHAI HỨNG NƯỚC</text>
+              <path d="M700 386 L682 386" stroke="#8aa5ae" stroke-width="1.5"/>
+              <text x="464" y="245" text-anchor="middle" font-size="11" fill="#657e89" font-weight="700">DÂY KÉO</text>
               <g transform="translate(36 36)">
-                <rect width="154" height="36" rx="18" fill="#ffffff" fill-opacity=".8" stroke="#dce9ed"/>
+                <rect width="185" height="36" rx="18" fill="#fff" fill-opacity=".82" stroke="#dce9ed"/>
                 <circle cx="18" cy="18" r="5" fill="#5ca9c1"/>
-                <text x="32" y="22" fill="#52717e" font-size="11" font-weight="700">NƯỚC MƯA → CƠ KHÍ</text>
+                <text x="32" y="22" fill="#52717e" font-size="11" font-weight="700">CHAI → PULY → CHỐT</text>
               </g>
             </svg>
             <div class="diagram-legend">
@@ -484,13 +474,13 @@
               <span><i class="legend-dot" style="background:#526d78"></i>Dây và đòn bẩy</span>
               <span><i class="legend-dot" style="background:#63adbf"></i>Rèm áo mưa</span>
             </div>
-            <div class="diagram-caption">Sơ đồ nguyên lý dạng mặt cắt, không phải bản vẽ chế tạo theo tỷ lệ. Chai chỉ nhả chốt; vòng đáy có trọng lượng riêng mới kéo rèm xuống.</div>
+            <div class="diagram-caption">Sơ đồ nguyên lý để giải thích chuyển động, không phải bản vẽ chế tạo theo tỷ lệ. Chai chỉ kéo dây rút chốt; gờ đỡ chịu tải khi chờ, còn vòng đáy tự trọng kéo rèm xuống.</div>
           </div>
 
           <div class="dimension-row">
             <div class="dimension-chip"><strong>Ø 1,6 m</strong><span>Mái vòm</span></div>
             <div class="dimension-chip"><strong>Ø 1,0 m</strong><span>Vòng phơi</span></div>
-            <div class="dimension-chip"><strong>1 chai</strong><span>Hứng nước mưa</span></div>
+            <div class="dimension-chip"><strong>1 chai</strong><span>Quả nặng kích hoạt</span></div>
           </div>
         </section>
 
@@ -514,20 +504,20 @@
           <section class="panel">
             <div class="panel-head"><div class="panel-title">Các giai đoạn</div><div class="panel-kicker">PROCESS</div></div>
             <div class="sim-phase-list">
-              <div class="sim-phase active" data-phase="0"><div class="sim-phase-num">01</div><div><strong>Thu nước mưa</strong><small>Máng gom nước và dẫn vào chai.</small></div></div>
-              <div class="sim-phase" data-phase="1"><div class="sim-phase-num">02</div><div><strong>Chai nặng dần</strong><small>Trọng lượng nước làm đầu dài của đòn bẩy hạ xuống.</small></div></div>
-              <div class="sim-phase" data-phase="2"><div class="sim-phase-num">03</div><div><strong>Đòn bẩy nhả chốt</strong><small>Đầu ngắn nâng lên, dây rút chốt giữ vòng rèm.</small></div></div>
-              <div class="sim-phase" data-phase="3"><div class="sim-phase-num">04</div><div><strong>Rèm tự hạ</strong><small>Trọng lực kéo vòng đáy trượt xuống theo dây dẫn hướng.</small></div></div>
+              <div class="sim-phase active" data-phase="0"><div class="sim-phase-num">01</div><div><strong>Thu nước mưa</strong><small>Máng dẫn nước vào chai treo.</small></div></div>
+              <div class="sim-phase" data-phase="1"><div class="sim-phase-num">02</div><div><strong>Chai nặng và đi xuống</strong><small>Chai kéo đầu dây thứ nhất xuống.</small></div></div>
+              <div class="sim-phase" data-phase="2"><div class="sim-phase-num">03</div><div><strong>Puly kéo chốt trượt</strong><small>Puly đổi hướng dây; đầu còn lại rút chốt ngang.</small></div></div>
+              <div class="sim-phase" data-phase="3"><div class="sim-phase-num">04</div><div><strong>Vòng đáy hạ rèm</strong><small>Trọng lực kéo vòng đáy xuống theo dây dẫn hướng.</small></div></div>
             </div>
           </section>
 
           <section class="panel">
             <div class="panel-head"><div class="panel-title">Giải thích dễ hiểu</div><div class="panel-kicker">WHY IT WORKS</div></div>
             <div class="sim-explain">
-              <strong id="detail-rule-title">Giống như chiếc bập bênh</strong>
-              <p id="detail-rule-text">Chai nước đặt ở đầu dài. Khi nước làm chai nặng hơn, đầu chai đi xuống và đầu ngắn bên kia đi lên. Đầu ngắn kéo dây để rút chốt.</p>
+              <strong id="detail-rule-title">Một chai nước kéo dây qua puly</strong>
+              <p id="detail-rule-text">Chai treo ở một đầu dây. Khi chai nặng dần, nó đi xuống; dây vòng qua puly cố định khiến đầu còn lại kéo chốt trượt sang bên.</p>
             </div>
-            <p class="small-note" style="margin-top:11px">Một puly nhỏ chỉ đổi hướng dây để bố trí gọn hơn. Puly không tự tạo thêm lực. Chai không kéo cả tấm rèm; chai chỉ nhả chốt, còn trọng lực kéo vòng đáy xuống.</p>
+            <p class="small-note" style="margin-top:11px">Puly cố định chỉ đổi hướng kéo, không tự nhân lực. Chai không kéo cả tấm rèm; chai chỉ rút chốt. Gờ đỡ chịu trọng lượng vòng ở trạng thái chờ, còn trọng lực kéo vòng đáy xuống sau khi chốt mở.</p>
           </section>
         </aside>
       </main>
@@ -574,6 +564,7 @@
 
     const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
     const initialCameraPosition = new THREE.Vector3(3.25, 2.55, 3.8);
+    const initialCameraTarget = new THREE.Vector3(0, 1.0, 0);
     camera.position.copy(initialCameraPosition);
 
     let renderer;
@@ -596,7 +587,7 @@
     controls.enableDamping = true;
     controls.dampingFactor = 0.065;
     controls.target.set(0, 1.0, 0);
-    controls.minDistance = 1.8;
+    controls.minDistance = 0.65;
     controls.maxDistance = 7.5;
     controls.maxPolarAngle = Math.PI * 0.49;
     controls.minPolarAngle = 0.2;
@@ -816,6 +807,7 @@
     const closedBottomY = 0.62;
     let currentBottomY = openBottomY;
     let targetBottomY = openBottomY;
+    let ringLatchTab = null;
     let reservoirLevel = 0;
     let manualCurtainOverride = false;
     const curtain = new THREE.Mesh(new THREE.CylinderGeometry(curtainRadius, curtainRadius, 1, 96, 1, true), curtainMat);
@@ -843,6 +835,7 @@
       curtain.position.y = (curtainTopY + currentBottomY) / 2;
       curtain.scale.y = height;
       curtainHem.position.y = currentBottomY;
+      if (ringLatchTab) ringLatchTab.position.y = currentBottomY;
       const positions = foldGeometry.attributes.position.array;
       for (let i = 0; i < 48; i++) {
         const a = (i / 48) * Math.PI * 2;
@@ -860,116 +853,118 @@
     }
     updateCurtainGeometry();
 
-    // Single rain bottle + seesaw lever + release latch.
-    // The bottle only releases the latch. Gravity on the lightweight lower curtain ring lowers the curtain.
+    // Hanging rain bottle + one fixed pulley + sliding release pin.
+    // The bottle only releases the pin; the weighted lower ring descends by gravity.
     const bottleShellMat = new THREE.MeshPhysicalMaterial({ color: 0xa8d8e4, roughness: 0.22, metalness: 0.08, transparent: true, opacity: 0.62, side: THREE.DoubleSide });
     const bottleWaterMat = new THREE.MeshStandardMaterial({ color: 0x268db8, roughness: 0.18, transparent: true, opacity: 0.92 });
-    const ropeMat = new THREE.LineBasicMaterial({ color: 0x536d78, transparent: true, opacity: 0.96 });
+    const ropeMat = new THREE.LineBasicMaterial({ color: 0x536d78, transparent: true, opacity: 0.98 });
     let latchReleased = false;
-    let targetLeverAngle = 0;
-    const leverPivotX = 1.55;
-    const leverPivotY = 1.42;
-    const leverGroup = new THREE.Group();
-    leverGroup.position.set(leverPivotX, leverPivotY, 0.16);
-    modelRoot.add(leverGroup);
+    const triggerX = 1.18;
+    const triggerZ = 2.15;
+    const bottleHomeY = 1.42;
 
-    const leverBeam = makeCylinder(0.035, 0.035, 1.14, darkSteelMat, 18);
-    leverBeam.rotation.z = Math.PI / 2;
-    leverGroup.add(leverBeam);
-    const leverHighlight = makeCylinder(0.009, 0.009, 0.92, steelMat, 12);
-    leverHighlight.rotation.z = Math.PI / 2;
-    leverHighlight.position.y = 0.035;
-    leverGroup.add(leverHighlight);
-
-    const leverSupport = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.16, 0.34, 4), blueMat);
-    leverSupport.position.set(leverPivotX, leverPivotY - 0.19, 0.16);
-    leverSupport.rotation.y = Math.PI / 4;
-    modelRoot.add(leverSupport);
-    const pivotCap = new THREE.Mesh(new THREE.SphereGeometry(0.105, 20, 16), steelMat);
-    pivotCap.position.set(leverPivotX, leverPivotY, 0.16);
-    modelRoot.add(pivotCap);
+    const pulleySupport = makeCylinder(0.025, 0.025, 0.58, steelMat, 12);
+    pulleySupport.rotation.z = Math.PI / 2;
+    pulleySupport.position.set(0.88, 2.43, triggerZ);
+    modelRoot.add(pulleySupport);
+    const pulleyHanger = makeCylinder(0.022, 0.022, 0.28, steelMat, 12);
+    pulleyHanger.position.set(triggerX, 2.34, triggerZ);
+    modelRoot.add(pulleyHanger);
+    const pulleyWheelGroup = new THREE.Group();
+    pulleyWheelGroup.position.set(triggerX, 2.20, triggerZ);
+    modelRoot.add(pulleyWheelGroup);
+    const pulleyWheel = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.026, 12, 36), darkSteelMat);
+    pulleyWheelGroup.add(pulleyWheel);
+    const pulleyHub = makeCylinder(0.035, 0.035, 0.15, steelMat, 18);
+    pulleyHub.rotation.x = Math.PI / 2;
+    pulleyWheelGroup.add(pulleyHub);
+    for (let i = 0; i < 4; i++) {
+      const spoke = new THREE.Mesh(new THREE.BoxGeometry(0.014, 0.19, 0.018), steelMat);
+      spoke.rotation.z = i * Math.PI / 4;
+      pulleyWheelGroup.add(spoke);
+    }
 
     const bottleGroup = new THREE.Group();
-    bottleGroup.position.set(0.52, -0.12, 0.02);
-    leverGroup.add(bottleGroup);
-    const bottleBody = new THREE.Mesh(new THREE.CylinderGeometry(0.105, 0.115, 0.32, 28, 1, true), bottleShellMat);
+    bottleGroup.position.set(triggerX, bottleHomeY, triggerZ);
+    modelRoot.add(bottleGroup);
+    const bottleBody = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.12, 0.36, 28, 1, true), bottleShellMat);
     bottleBody.castShadow = true;
     bottleGroup.add(bottleBody);
-    const bottleBottom = makeCylinder(0.108, 0.108, 0.025, darkSteelMat, 28);
-    bottleBottom.position.y = -0.16;
+    const bottleBottom = makeCylinder(0.112, 0.112, 0.025, darkSteelMat, 28);
+    bottleBottom.position.y = -0.18;
     bottleGroup.add(bottleBottom);
-    const bottleNeck = makeCylinder(0.055, 0.07, 0.07, bottleShellMat, 24);
-    bottleNeck.position.y = 0.19;
+    const bottleNeck = makeCylinder(0.058, 0.07, 0.075, bottleShellMat, 24);
+    bottleNeck.position.y = 0.215;
     bottleGroup.add(bottleNeck);
     const bottleLip = new THREE.Mesh(new THREE.TorusGeometry(0.064, 0.012, 8, 28), steelMat);
     bottleLip.rotation.x = Math.PI / 2;
-    bottleLip.position.y = 0.23;
+    bottleLip.position.y = 0.255;
     bottleGroup.add(bottleLip);
-    const bottleWater = new THREE.Mesh(new THREE.CylinderGeometry(0.082, 0.082, 0.20, 24), bottleWaterMat);
-    bottleWater.position.y = -0.255;
+    const bottleWater = new THREE.Mesh(new THREE.CylinderGeometry(0.084, 0.084, 0.22, 24), bottleWaterMat);
+    bottleWater.position.y = -0.16;
     bottleGroup.add(bottleWater);
-    const bottleWaterSurface = new THREE.Mesh(new THREE.CircleGeometry(0.082, 24), bottleWaterMat);
+    const bottleWaterSurface = new THREE.Mesh(new THREE.CircleGeometry(0.084, 24), bottleWaterMat);
     bottleWaterSurface.rotation.x = -Math.PI / 2;
-    bottleWaterSurface.position.y = -0.155;
+    bottleWaterSurface.position.y = -0.05;
     bottleGroup.add(bottleWaterSurface);
 
-    // Rain gutter and short downpipe feeding the bottle.
+    // The rain gutter feeds the suspended bottle.
     const collectorPipePoints = [
-      new THREE.Vector3(2.28, 2.42, 0.16),
-      new THREE.Vector3(2.30, 2.02, 0.16),
-      new THREE.Vector3(2.18, 1.83, 0.16),
-      new THREE.Vector3(2.08, 1.68, 0.16)
+      new THREE.Vector3(2.28, 2.42, 1.38),
+      new THREE.Vector3(2.12, 2.13, 1.68),
+      new THREE.Vector3(1.72, 1.92, 1.96),
+      new THREE.Vector3(1.22, 1.80, 2.04)
     ];
-    addTube(collectorPipePoints, 0.024, blueMat, modelRoot, 24);
+    addTube(collectorPipePoints, 0.024, blueMat, modelRoot, 32);
     const funnel = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.13, 0.10, 28, 1, true), blueMat);
-    funnel.position.set(2.08, 1.65, 0.16);
+    funnel.position.set(1.22, 1.78, 2.04);
     funnel.rotation.x = Math.PI;
     modelRoot.add(funnel);
 
-    // One small fixed guide pulley changes the pull-cord direction toward the latch.
-    const guidePulley = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.026, 10, 32), darkSteelMat);
-    guidePulley.position.set(0.92, 1.78, 0.25);
-    modelRoot.add(guidePulley);
-    const guidePulleyAxle = makeCylinder(0.025, 0.025, 0.14, steelMat, 12);
-    guidePulleyAxle.rotation.x = Math.PI / 2;
-    guidePulleyAxle.position.set(0.92, 1.78, 0.25);
-    modelRoot.add(guidePulleyAxle);
-
-    // A simple sliding pin holds the lower curtain ring in the raised position.
+    // The lower ring rests on a fixed shelf; the pin only keeps its tab from slipping.
     const latchGroup = new THREE.Group();
-    latchGroup.position.set(0.60, openBottomY, 0.24);
+    latchGroup.position.set(0.90, openBottomY, 2.15);
     modelRoot.add(latchGroup);
-    const latchBracket = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.13, 0.12), blueMat);
+    const latchBracket = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.14, 0.13), blueMat);
     latchGroup.add(latchBracket);
-    const latchPin = makeCylinder(0.025, 0.025, 0.24, steelMat, 16);
+    const latchGuide = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.05, 0.08), darkSteelMat);
+    latchGuide.position.set(-0.02, 0.015, 0);
+    latchGroup.add(latchGuide);
+    const latchPin = makeCylinder(0.026, 0.026, 0.25, steelMat, 16);
     latchPin.rotation.z = Math.PI / 2;
-    latchPin.position.x = 0.12;
+    latchPin.position.set(-0.12, 0.015, 0);
     latchGroup.add(latchPin);
-    const latchTip = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 12), darkSteelMat);
-    latchTip.position.x = 0.24;
+    const latchTip = new THREE.Mesh(new THREE.SphereGeometry(0.037, 16, 12), darkSteelMat);
+    latchTip.position.set(-0.245, 0.015, 0);
     latchGroup.add(latchTip);
+    const ringShelf = new THREE.Mesh(new THREE.BoxGeometry(0.20, 0.055, 0.14), steelMat);
+    ringShelf.position.set(0.66, openBottomY - 0.10, 2.15);
+    modelRoot.add(ringShelf);
+    ringLatchTab = new THREE.Mesh(new THREE.BoxGeometry(0.20, 0.09, 0.12), blueMat);
+    ringLatchTab.position.set(0.66, openBottomY, 2.15);
+    modelRoot.add(ringLatchTab);
 
     const cordGeometry = new THREE.BufferGeometry();
-    cordGeometry.setAttribute("position", new THREE.BufferAttribute(new Float32Array(9), 3));
-    const leverCord = new THREE.Line(cordGeometry, ropeMat);
-    leverCord.frustumCulled = false;
-    modelRoot.add(leverCord);
-
-    function updateLeverCord() {
-      const angle = leverGroup.rotation.z;
-      const leftX = leverPivotX + Math.cos(angle) * -0.38;
-      const leftY = leverPivotY + Math.sin(angle) * -0.38;
+    cordGeometry.setAttribute("position", new THREE.BufferAttribute(new Float32Array(18), 3));
+    const releaseCord = new THREE.Line(cordGeometry, ropeMat);
+    releaseCord.frustumCulled = false;
+    modelRoot.add(releaseCord);
+    function updateReleaseCord() {
+      const endX = latchGroup.position.x + latchPin.position.x + 0.125;
       const points = [
-        new THREE.Vector3(leftX, leftY, 0.25),
-        new THREE.Vector3(0.92, 1.78, 0.25),
-        new THREE.Vector3(latchGroup.position.x + 0.04, openBottomY, 0.25)
+        new THREE.Vector3(triggerX, bottleGroup.position.y + 0.255, triggerZ + 0.035),
+        new THREE.Vector3(triggerX, 2.08, triggerZ + 0.035),
+        new THREE.Vector3(triggerX - 0.035, 2.16, triggerZ + 0.035),
+        new THREE.Vector3(triggerX - 0.12, 2.20, triggerZ + 0.035),
+        new THREE.Vector3(1.00, 2.20, triggerZ + 0.035),
+        new THREE.Vector3(endX, 2.20, triggerZ + 0.035)
       ];
       const attr = cordGeometry.attributes.position;
       for (let i = 0; i < points.length; i++) attr.setXYZ(i, points[i].x, points[i].y, points[i].z);
       attr.needsUpdate = true;
       cordGeometry.computeBoundingSphere();
     }
-    updateLeverCord();
+    updateReleaseCord();
 
     // The compact physical model maps to a 1.6 m dome and an approximately 1.0 m rotating rack.
     modelRoot.scale.set(0.314, 0.42, 0.314);
@@ -1086,7 +1081,7 @@
         curtainState.style.color = '#247e69';
       } else if (ratio > 0.18) {
         curtainState.textContent = 'ĐANG HẠ RÈM';
-        curtainDescription.textContent = 'Chai nước làm đòn bẩy nhả chốt; vòng đáy đang trượt xuống nhờ trọng lực.';
+        curtainDescription.textContent = 'Chai nước kéo dây qua puly để rút chốt; vòng đáy đang trượt xuống nhờ trọng lực.';
         curtainState.style.color = '#a16d25';
       } else {
         curtainState.textContent = 'ĐANG MỞ';
@@ -1119,7 +1114,6 @@
     document.getElementById('close-curtain').addEventListener('click', () => {
       manualCurtainOverride = true;
       latchReleased = true;
-      targetLeverAngle = 0.16;
       targetBottomY = closedBottomY;
       showToast('Đã nhả chốt — trọng lực đang hạ rèm.');
     });
@@ -1127,7 +1121,8 @@
       manualCurtainOverride = true;
       latchReleased = false;
       reservoirLevel = 0;
-      targetLeverAngle = 0;
+      bottleGroup.position.y = bottleHomeY;
+      latchPin.position.x = -0.12;
       targetBottomY = openBottomY;
       showToast('Đã đặt lại chai, đòn bẩy và chốt giữ rèm.');
     });
@@ -1146,11 +1141,17 @@
       autoRotateButton.classList.toggle('primary', autoRotate);
       showToast(autoRotate ? 'Vòng treo đang tự xoay.' : 'Đã dừng tự xoay vòng treo.');
     });
+    document.getElementById('focus-mechanism').addEventListener('click', () => {
+      camera.position.set(1.02, 1.22, 2.05);
+      controls.target.set(0.37, 0.86, 0.68);
+      controls.update();
+      showToast('Đang xem cận cảnh chai nước, puly cố định và chốt trượt.');
+    });
     document.getElementById('reset-view').addEventListener('click', () => {
       camera.position.copy(initialCameraPosition);
-      controls.target.set(0, 1.0, 0);
+      controls.target.copy(initialCameraTarget);
       controls.update();
-      showToast('Đã đặt lại góc nhìn ban đầu.');
+      showToast('Đã đặt lại góc nhìn toàn cảnh.');
     });
 
     // Responsive renderer sizing
@@ -1197,7 +1198,7 @@
       });
     });
 
-    // Independent step-by-step SVG simulation for the single-bottle lever latch.
+    // Independent step-by-step simulation for the hanging bottle, fixed pulley and sliding pin.
     const simStartButton = document.getElementById("start-mechanism");
     const simResetButton = document.getElementById("reset-mechanism");
     const simSpeed = document.getElementById("mechanism-speed");
@@ -1206,7 +1207,8 @@
     const simDescription = document.getElementById("detail-description");
     const simProgress = document.getElementById("detail-progress");
     const simWater = document.getElementById("detail-water-fill");
-    const simLever = document.getElementById("lever-beam");
+    const simBottle = document.getElementById("water-bottle");
+    const simPulley = document.getElementById("pulley-wheel");
     const simLatch = document.getElementById("latch-assembly");
     const simCord = document.getElementById("pull-cord");
     const simCurtain = document.getElementById("curtain-fabric");
@@ -1220,64 +1222,60 @@
     let simFrame = 0;
     let simStartTime = 0;
     let simRunning = false;
-    let simProgressValue = 0;
 
     function smoothStep(value) {
       const x = THREE.MathUtils.clamp(value, 0, 1);
       return x * x * (3 - 2 * x);
     }
     function setMechanismProgress(progress) {
-      simProgressValue = THREE.MathUtils.clamp(progress, 0, 1);
-      const p = simProgressValue;
-      const fill = smoothStep(p / 0.43);
-      const lever = smoothStep((p - 0.34) / 0.19);
-      const release = smoothStep((p - 0.51) / 0.08);
-      const drop = smoothStep((p - 0.60) / 0.34);
-      const waterHeight = 52 * fill;
+      const p = THREE.MathUtils.clamp(progress, 0, 1);
+      const fill = smoothStep(p / 0.48);
+      const bottleDrop = smoothStep((p - 0.30) / 0.28);
+      const release = smoothStep((p - 0.48) / 0.14);
+      const drop = smoothStep((p - 0.63) / 0.34);
+      const waterHeight = 58 * fill;
       simWater.setAttribute("height", waterHeight.toFixed(1));
-      simWater.setAttribute("y", (438 - waterHeight).toFixed(1));
-      simLever.setAttribute("transform", "rotate(" + (11.5 * lever).toFixed(2) + " 460 448)");
-
-      const latchShift = 27 * release;
+      simWater.setAttribute("y", (436 - waterHeight).toFixed(1));
+      const bottleY = 25 * bottleDrop;
+      simBottle.setAttribute("transform", "translate(0 " + bottleY.toFixed(1) + ")");
+      simPulley.setAttribute("transform", "rotate(" + (360 * bottleDrop).toFixed(1) + " 660 250)");
+      const latchShift = 28 * release;
       simLatch.setAttribute("transform", "translate(" + (-latchShift).toFixed(1) + " 0)");
-      const angle = 11.5 * lever * Math.PI / 180;
-      const leftX = 460 - Math.cos(angle) * 115;
-      const leftY = 448 - Math.sin(angle) * 115;
-      const latchEndX = 250 - latchShift;
+      const ropeEnd = 300 - latchShift;
       simCord.setAttribute("d",
-        "M" + leftX.toFixed(1) + " " + leftY.toFixed(1) +
-        " Q 326 397 310 350 Q 294 300 " + latchEndX.toFixed(1) + " 262");
+        "M660 " + (350 + bottleY).toFixed(1) +
+        " L660 275 Q660 225 620 225 L" + ropeEnd.toFixed(1) + " 225 L" + ropeEnd.toFixed(1) + " 253");
       const curtainHeight = 40 + 190 * drop;
       simCurtain.setAttribute("height", curtainHeight.toFixed(1));
       simHem.setAttribute("d", "M260 " + (228 + curtainHeight).toFixed(1) + " Q460 " + (234 + curtainHeight).toFixed(1) + " 660 " + (228 + curtainHeight).toFixed(1));
       simGuideLeft.setAttribute("cy", (268 + 190 * drop).toFixed(1));
       simGuideRight.setAttribute("cy", (268 + 190 * drop).toFixed(1));
       simProgress.style.width = (100 * p).toFixed(0) + "%";
-      simRainStream.style.opacity = p < 0.44 ? "0.9" : "0.22";
+      simRainStream.style.opacity = p < 0.48 ? "0.9" : "0.18";
 
       let activePhase = 0;
       let status = "ĐANG HỨNG NƯỚC";
-      let description = "Nước mưa chảy từ máng vào chai. Chai tăng trọng lượng nhưng chốt vẫn đang giữ vòng rèm.";
-      let ruleTitle = "1. Chai nước là quả cân";
-      let ruleText = "Nước tích lại làm chai nặng hơn. Vì chai nằm ở đầu dài của đòn bẩy nên nó tạo mô-men làm đầu chai đi xuống.";
-      if (p >= 0.34 && p < 0.52) {
+      let description = "Máng thu nước mưa vào chai treo. Chai còn nhẹ nên chốt vẫn giữ vòng đáy ở vị trí chờ.";
+      let ruleTitle = "1. Nước làm chai nặng dần";
+      let ruleText = "Chai được treo ở một đầu dây. Nước tích lại làm trọng lượng tăng và chai bắt đầu dịch xuống.";
+      if (p >= 0.34 && p < 0.50) {
         activePhase = 1;
-        status = "ĐÒN BẨY ĐANG NGHIÊNG";
-        description = "Đầu dài mang chai đi xuống; đầu ngắn bên kia nâng lên giống như một chiếc bập bênh.";
-        ruleTitle = "2. Hai đầu đi ngược chiều";
-        ruleText = "Thanh đòn bẩy quay quanh điểm tựa. Chai ở đầu dài đi xuống, đầu ngắn đi lên và kéo sợi dây.";
-      } else if (p >= 0.52 && p < 0.63) {
+        status = "CHAI ĐANG ĐI XUỐNG";
+        description = "Chai nặng hơn kéo đầu dây thứ nhất đi xuống. Dây được dẫn qua bánh puly cố định ở phía trên.";
+        ruleTitle = "2. Chai kéo đầu dây xuống";
+        ruleText = "Chuyển động của chai truyền lực căng vào sợi dây. Chai không cần đòn bẩy hay phao nổi.";
+      } else if (p >= 0.50 && p < 0.65) {
         activePhase = 2;
-        status = "CHỐT ĐÃ NHẢ";
-        description = "Dây đi qua puly dẫn hướng và kéo chốt trượt ra khỏi móc đang giữ vòng đáy rèm.";
-        ruleTitle = "3. Dây chỉ nhả chốt";
-        ruleText = "Đầu ngắn nâng lên kéo dây. Puly nhỏ chỉ đổi hướng dây để kéo chốt theo phương ngang; nó không tự tạo thêm lực.";
-      } else if (p >= 0.63) {
+        status = "CHỐT ĐANG ĐƯỢC RÚT";
+        description = "Puly đổi hướng dây: đầu dây còn lại kéo ngang, rút chốt khỏi tai giữ của vòng đáy.";
+        ruleTitle = "3. Puly đổi hướng lực kéo";
+        ruleText = "Một puly cố định chỉ đổi hướng kéo, không tự nhân lực. Chốt trượt sang bên để giải phóng vòng đáy.";
+      } else if (p >= 0.65) {
         activePhase = 3;
-        status = p >= 0.98 ? "RÈM ĐÃ HẠ" : "RÈM ĐANG HẠ";
-        description = p >= 0.98 ? "Vòng đáy đã xuống vị trí thấp. Rèm áo mưa bao quanh khu vực treo quần áo." : "Chốt đã mở. Trọng lượng của vòng đáy kéo rèm trượt xuống theo hai dây dẫn hướng.";
-        ruleTitle = "4. Trọng lực kéo rèm";
-        ruleText = "Chai không kéo cả tấm rèm. Chai chỉ nhả chốt; vòng đáy được làm đủ nặng để tự trượt xuống và kéo tấm áo mưa theo.";
+        status = p >= 0.98 ? "RÈM ĐÃ HẠ" : "VÒNG ĐÁY ĐANG HẠ";
+        description = p >= 0.98 ? "Vòng đáy đã xuống vị trí thấp và kéo tấm rèm áo mưa bao quanh khu vực phơi." : "Chốt đã rút khỏi tai giữ. Vòng đáy trượt theo các dây dẫn hướng nhờ trọng lực.";
+        ruleTitle = "4. Trọng lực kéo rèm xuống";
+        ruleText = "Chai chỉ rút chốt; các gờ đỡ chịu tải ở trạng thái chờ. Khi chốt mở, trọng lượng vòng đáy kéo rèm trượt xuống.";
       }
       simStatus.textContent = status;
       simDescription.textContent = description;
@@ -1289,7 +1287,7 @@
       });
       if (p >= 1) {
         simStatus.textContent = "RÈM ĐÃ HẠ XONG";
-        simDescription.textContent = "Mô phỏng hoàn tất. Đổ nước khỏi chai, đưa đòn bẩy về vị trí cân bằng, nâng vòng đáy và gài lại chốt để thử lại.";
+        simDescription.textContent = "Mô phỏng hoàn tất. Đổ nước khỏi chai, nâng vòng đáy, đưa chốt về vị trí khóa rồi gài lại để thử lần tiếp theo.";
       }
     }
     function resetMechanismSimulation() {
@@ -1327,8 +1325,6 @@
       simSpeedValue.textContent = Number(simSpeed.value).toFixed(1).replace(".", ",") + "×";
     });
     setMechanismProgress(0);
-
-    // Animation loop
     const clock = new THREE.Clock();
     function animate() {
       requestAnimationFrame(animate);
@@ -1341,27 +1337,29 @@
         rackPivot.rotation.y += delta * 0.34;
       }
 
-      // Rain fills one bottle. When it reaches the trigger level, the long arm drops,
-      // the short arm lifts the cord, the latch releases, and gravity lowers the curtain.
+      // Rain fills the hanging bottle. Its weight pulls one end of the cord down;
+      // the fixed pulley redirects the other end horizontally to retract the sliding pin.
       const fillTarget = weather === 'rain' && autoCurtain && !manualCurtainOverride ? 1 : 0;
       reservoirLevel = THREE.MathUtils.damp(reservoirLevel, fillTarget, weather === 'rain' ? 0.52 + rainPower * 0.72 : 0.72, delta);
       if (autoCurtain && !manualCurtainOverride && !latchReleased && reservoirLevel >= 0.62) {
         latchReleased = true;
-        targetLeverAngle = 0.16;
         targetBottomY = closedBottomY;
-        showToast('Chai đủ nặng — đòn bẩy đã nhả chốt, rèm tự hạ!');
+        showToast('Chai đủ nặng — dây đã rút chốt, rèm tự hạ!');
       }
       if (!latchReleased) targetBottomY = openBottomY;
       currentBottomY = THREE.MathUtils.damp(currentBottomY, targetBottomY, 2.1, delta);
       updateCurtainGeometry();
 
-      leverGroup.rotation.z = THREE.MathUtils.damp(leverGroup.rotation.z, targetLeverAngle || 0, 2.8, delta);
-      latchGroup.position.x = THREE.MathUtils.damp(latchGroup.position.x, latchReleased ? 0.34 : 0.60, 3.8, delta);
       const waterScale = Math.max(0.001, reservoirLevel);
       bottleWater.scale.y = waterScale;
-      bottleWater.position.y = -0.15 + 0.10 * waterScale;
-      bottleWaterSurface.position.y = -0.15 + 0.20 * waterScale;
-      updateLeverCord();
+      bottleWater.position.y = -0.16 + 0.11 * waterScale;
+      bottleWaterSurface.position.y = -0.05 + 0.11 * waterScale;
+      bottleGroup.position.y = THREE.MathUtils.damp(bottleGroup.position.y, bottleHomeY - 0.18 * reservoirLevel, 2.6, delta);
+      const pinTarget = latchReleased ? 0.12 : -0.12;
+      latchPin.position.x = THREE.MathUtils.damp(latchPin.position.x, pinTarget, 4.2, delta);
+      latchTip.position.x = latchPin.position.x - 0.125;
+      pulleyWheelGroup.rotation.z = THREE.MathUtils.damp(pulleyWheelGroup.rotation.z, reservoirLevel * 0.8, 3.2, delta);
+      updateReleaseCord();
       updateStatusText();
 
       if (weather === 'rain') {
